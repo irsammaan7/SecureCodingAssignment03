@@ -1,0 +1,15 @@
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:10:34 +0500] "GET /jenkins HTTP/1.1" 404 759
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:16:37 +0500] "GET /jenkins HTTP/1.1" 404 759
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:07 +0500] "GET /jenkins HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:07 +0500] "GET /jenkins/ HTTP/1.1" 503 516
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:07 +0500] "GET /jenkins/static/b52b75d2/css/loading.css HTTP/1.1" 200 1191
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:07 +0500] "GET /jenkins/static/b52b75d2/jsbundles/simple-page.css HTTP/1.1" 200 6789
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:07 +0500] "GET /jenkins/static/b52b75d2/images/svgs/logo.svg HTTP/1.1" 200 29819
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:07 +0500] "GET /jenkins/static/b52b75d2/scripts/loading.js HTTP/1.1" 200 1185
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:12 +0500] "GET /jenkins/ HTTP/1.1" 403 650
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:12 +0500] "GET /jenkins/ HTTP/1.1" 403 650
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:12 +0500] "GET /jenkins/static/b52b75d2/scripts/redirect.js HTTP/1.1" 200 137
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:12 +0500] "GET /jenkins/login?from=%2Fjenkins%2F HTTP/1.1" 200 747
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:12 +0500] "GET /jenkins/static/b52b75d2/favicon.ico HTTP/1.1" 200 17542
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:20 +0500] "POST /jenkins/j_spring_security_check HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [14/Oct/2025:21:54:20 +0500] "GET /jenkins/loginError HTTP/1.1" 401 764

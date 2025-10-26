@@ -1,0 +1,28 @@
+@"
+# Ignore Windows + system folders
+$Recycle.Bin/
+System Volume Information/
+Config.Msi/
+*.msi
+*.dll
+*.zip
+*.exe
+*.jar
+*.war
+*.iso
+*.img
+
+# Ignore IDE/build output
+target/
+build/
+out/
+*.class
+*.log
+*.tmp
+
+# Ignore environment + local settings
+.env
+.idea/
+.vscode/
+*.iml
+"@ | Out-File -Encoding utf8 .gitignore

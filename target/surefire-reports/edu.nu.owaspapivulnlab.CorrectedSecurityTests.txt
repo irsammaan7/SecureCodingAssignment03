@@ -1,0 +1,108 @@
+-------------------------------------------------------------------------------
+Test set: edu.nu.owaspapivulnlab.CorrectedSecurityTests
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 9, Errors: 0, Skipped: 0, Time elapsed: 9.673 s <<< FAILURE! -- in edu.nu.owaspapivulnlab.CorrectedSecurityTests
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testMassAssignment_Fixed -- Time elapsed: 1.127 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<201>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testMassAssignment_Fixed(CorrectedSecurityTests.java:181)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testSearchSecurity_Fixed -- Time elapsed: 0.430 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<401>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testSearchSecurity_Fixed(CorrectedSecurityTests.java:215)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testRateLimiting_Fixed -- Time elapsed: 0.709 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<401> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testRateLimiting_Fixed(CorrectedSecurityTests.java:234)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testErrorHandling_Fixed -- Time elapsed: 0.286 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.getValidJwtToken(CorrectedSecurityTests.java:84)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testErrorHandling_Fixed(CorrectedSecurityTests.java:255)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testBOLA_Fixed -- Time elapsed: 0.296 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.getValidJwtToken(CorrectedSecurityTests.java:84)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testBOLA_Fixed(CorrectedSecurityTests.java:130)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testExcessiveDataExposure_Fixed -- Time elapsed: 0.295 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.getValidJwtToken(CorrectedSecurityTests.java:84)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testExcessiveDataExposure_Fixed(CorrectedSecurityTests.java:141)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testAuthentication_BCryptWorking -- Time elapsed: 0.288 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testAuthentication_BCryptWorking(CorrectedSecurityTests.java:124)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testBrokenFunctionLevelAuthorization_Fixed -- Time elapsed: 0.275 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.getValidJwtToken(CorrectedSecurityTests.java:84)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testBrokenFunctionLevelAuthorization_Fixed(CorrectedSecurityTests.java:157)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+edu.nu.owaspapivulnlab.CorrectedSecurityTests.testInputValidation_Fixed -- Time elapsed: 0.297 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<429>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.getValidJwtToken(CorrectedSecurityTests.java:84)
+	at edu.nu.owaspapivulnlab.CorrectedSecurityTests.testInputValidation_Fixed(CorrectedSecurityTests.java:189)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
